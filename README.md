@@ -80,3 +80,7 @@ Open an issue with the output of `hyprctl version`, your graphics card, and what
 - In our measurement, a page with constant animation took Hyprland from 4% to 6% of one processor core.
 
 MIT License.
+
+## Follow us
+
+New themes and tools, in short films: [@root.artisan on Instagram](https://www.instagram.com/root.artisan/).
