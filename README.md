@@ -69,9 +69,9 @@ rm -r ~/.local/share/hypr-clear-text ~/.local/share/hypr-clear-text-source ~/.lo
 
 Take the line out of `autostart.lua` too, if you added it.
 
-## Report a problem
+## Report a bug
 
-Open an issue with the output of `hyprctl version`, your graphics card, and what you were doing. A crash report is in `~/.cache/hyprland/`; read it before you post it, it contains your computer's name.
+[Report a bug](https://github.com/RootArtisan/hypr-clear-text/issues/new?template=bug.yml) with the output of `hyprctl version`, your graphics card, and what you were doing. A crash report is in `~/.cache/hyprland/`; read it before you post it, it contains your computer's name.
 
 ## Good to know
 

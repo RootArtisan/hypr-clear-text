@@ -1,0 +1,35 @@
+name: Report a bug
+description: Something does not work as it should
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thank you for helping to fix it. This page is public: leave out names, e-mail addresses and private files."
+  - type: textarea
+    id: happened
+    attributes:
+      label: "What happened?"
+      description: "What you did, step by step, what you expected and what you saw instead."
+    validations:
+      required: true
+  - type: textarea
+    id: versions
+    attributes:
+      label: "Versions"
+      description: "The output of `hyprctl version`."
+    validations:
+      required: true
+  - type: input
+    id: card
+    attributes:
+      label: "Graphics card"
+      description: "For example: Intel Iris Xe"
+    validations:
+      required: true
+  - type: textarea
+    id: extra
+    attributes:
+      label: "Crash report or picture"
+      description: "A crash report is in `~/.cache/hyprland/`. Read it before you post it: it contains your computer's name."
+    validations:
+      required: false
