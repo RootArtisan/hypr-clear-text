@@ -84,3 +84,5 @@ MIT License.
 ## Follow us
 
 New themes and tools, in short films: [@root.artisan on Instagram](https://www.instagram.com/root.artisan/).
+
+Guide and more tools: [rootartisan.com](https://rootartisan.com/clear-text)
