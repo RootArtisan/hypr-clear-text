@@ -77,7 +77,7 @@ Take the line out of `autostart.lua` too, if you added it.
 
 - It uses Hyprland's own window transformers and patches nothing.
 - Menus that open over a window, and full-screen films and games, stay solid.
-- In our measurement, a page with constant animation took Hyprland from 4% to 6% of one processor core.
+- Sharp letters over a see-through window cost little: in our measurement, a page with constant animation took Hyprland from 4% to 6% of one processor core.
 
 MIT License.
 
