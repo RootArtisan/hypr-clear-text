@@ -13,9 +13,9 @@ Ordinary window opacity fades everything, letters included. Clear Text finds the
 
 | | |
 |---|---|
-| Tested on | Omarchy 4.6.1, Hyprland 0.57.2, one laptop with AMD graphics and one screen |
+| Tested on | Omarchy 4.6.1, Hyprland 0.57.2, one laptop with AMD graphics. Two screens with different scaling (2 and 1.25) were tested as virtual screens, not with a real second monitor |
 | Stress test | about 1,350 random actions in separate test sessions (windows opened, closed, resized, made full screen, a virtual screen added and removed, the plugin unloaded and loaded), one of them under a memory checker: no crash, no memory error |
-| Not tested | NVIDIA and Intel graphics, HDR, several screens, other Hyprland versions, many days of use. Hyprland's Vulkan renderer is not supported: the plugin refuses to load there |
+| Not tested | NVIDIA and Intel graphics, HDR, a real second monitor, other Hyprland versions, many days of use. Hyprland's Vulkan renderer is not supported: the plugin refuses to load there |
 | Needs | `make`, `g++`, `pkg-config` and Hyprland's own headers (on Arch and Omarchy they come with `base-devel` and `hyprland`) |
 | Network, personal data | none: it reads the pixels of your windows on your own graphics card to find the background color, and keeps nothing |
 
